@@ -148,7 +148,16 @@ nav button {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 1rem
+  gap: 1rem;
+}
+
+.about-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: 90vh;
+  gap: 1rem;
 }
 
 .about-text {
@@ -169,7 +178,7 @@ nav button {
   color: white;
 
   width: 800px;
-  height: 400px;
+  height: 500px;
 }
 
 .contact-text {

@@ -66,7 +66,13 @@ export default class AboutPage {
       contactEmail
     );
 
-    aboutContainer.append(aboutTextContainer, aboutImage, contactContainer);
+    const aboutWrapper = new Element("div", {
+      class: "about-wrapper",
+    }).createElement();
+
+    aboutWrapper.append(aboutTextContainer, aboutImage)
+
+    aboutContainer.append(aboutWrapper, contactContainer);
     return aboutContainer;
   }
 }
