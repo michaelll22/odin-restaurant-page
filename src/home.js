@@ -36,6 +36,12 @@ export default class HomePage {
 
     homeContainer.append(textWrapper, imageHolder);
 
+    this.ctaBtn = ctaBtn;
+
     return homeContainer;
+  }
+
+  getButton() {
+    return this.ctaBtn;
   }
 }

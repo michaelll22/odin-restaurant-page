@@ -13,6 +13,11 @@ function render(page) {
       page.createMenuPage?.() ||
       page.createAboutPage?.()
   );
+
+  if (page instanceof HomePage) {
+    const btn = page.getButton();
+    btn.addEventListener("click", () => render(new MenuPage()));
+  }
 }
 
 // Home
@@ -28,4 +33,4 @@ menu.addEventListener("click", () => render(new MenuPage()));
 const about = document.querySelector("#about");
 about.addEventListener("click", () => render(new AboutPage()));
 
-render(new AboutPage());
+render(new HomePage());
