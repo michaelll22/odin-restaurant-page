@@ -23,7 +23,7 @@ export default class AboutPage {
       {
         class: "about-imgplaceholder",
       },
-      "Restaurant Iamge"
+      "Restaurant Image"
     ).createElement();
 
     aboutTextContainer.append(aboutText, aboutSubtext);
@@ -32,7 +32,41 @@ export default class AboutPage {
       class: "about-container",
     }).createElement();
 
-    aboutContainer.append(aboutTextContainer, aboutImage);
+    // contact
+    const contact = new Element(
+      "h3",
+      { class: "contact-text" },
+      "Contact Us Here!"
+    ).createElement();
+
+    const contactAddress = new Element(
+      "p",
+      { class: "contact-address" },
+      "B1 L2 Street, Void, 1234"
+    ).createElement();
+    const contactNumber = new Element(
+      "p",
+      { class: "contact-number" },
+      "0123456789"
+    ).createElement();
+    const contactEmail = new Element(
+      "p",
+      { class: "contact-email" },
+      "email@email.com"
+    ).createElement();
+
+    const contactContainer = new Element("address", {
+      class: "contact-container",
+    }).createElement();
+
+    contactContainer.append(
+      contact,
+      contactAddress,
+      contactNumber,
+      contactEmail
+    );
+
+    aboutContainer.append(aboutTextContainer, aboutImage, contactContainer);
     return aboutContainer;
   }
 }
